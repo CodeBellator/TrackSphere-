@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>TrackSphere (Project Progress Tracker)</h1>
+        <div class="header-user">
+            <span id="welcomeUser"></span>
+            <button id="logoutBtn" class="btn danger">Logout</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="toolbar">
+            <button id="addProjectBtn" class="btn primary">＋ Add New Project</button>
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Search by title or student...">
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="AI">AI/ML</option>
+                    <option value="Mobile App">Mobile App</option>
+                    <option value="Data Science">Data Science</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="project-table-container">
+            <table id="projectTable">
+                <thead>
+                    <tr>
+                        <th>Project Title</th>
+                        <th>Team Members</th>
+                        <th>Category</th>
+                        <th>Mentor</th>
+                        <th>Completion %</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </main>
+
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modalTitle">Add New Project</h2>
+            <form id="projectForm">
+                <input type="hidden" id="projectId">
+                <div class="form-group">
+                    <label for="title">Project Title</label>
+                    <input type="text" id="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="teamMembers">Team Members (comma-separated)</label>
+                    <input type="text" id="teamMembers" required>
+                </div>
+                 <div class="form-group">
+                    <label for="languages">Languages/Tech (comma-separated)</label>
+                    <input type="text" id="languages" required>
+                </div>
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" required>
+                        <option value="Web Development">Web Development</option>
+                        <option value="AI">AI/ML</option>
+                        <option value="Mobile App">Mobile App</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mentor">Mentor</label>
+                    <input type="text" id="mentor" required>
+                </div>
+                <div class="form-group">
+                    <label for="completion">Completion Percentage</label>
+                    <input type="range" id="completion" min="0" max="100" value="0">
+                    <span id="completionValue">0%</span>
+                </div>
+                <div class="form-group">
+                    <label for="startDate">Start Date</label>
+                    <input type="date" id="startDate" required>
+                </div>
+                 <div class="form-group">
+                    <label for="endDate">End Date</label>
+                    <input type="date" id="endDate" required>
+                </div>
+                <button type="submit" class="btn primary">Save Project</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="projectDetailModal" class="modal">
+        <div class="modal-content large">
+            <span class="close-btn">&times;</span>
+            <div id="projectDetailContent">
+                </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

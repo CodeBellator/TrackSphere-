@@ -1,0 +1,54 @@
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: var(--light-gray);
+}
+
+.auth-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.auth-card h1 {
+    margin-bottom: 1.5rem;
+    color: var(--dark-gray);
+}
+
+.hidden {
+    display: none;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.auth-switch {
+    margin-top: 1.5rem;
+    font-size: 0.9em;
+}
+
+.auth-switch a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#authMessage {
+    margin-top: 1rem;
+    font-weight: 500;
+}
+
+#authMessage.success {
+    color: var(--success-color);
+}
+
+#authMessage.error {
+    color: var(--danger-color);
+}
