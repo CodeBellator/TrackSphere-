@@ -8,11 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // --- MOCK DATA (Simulates a database) ---
+    
     let projects = [
-        { id: 1, title: "E-Commerce Platform", teamMembers: ["Alice", "Bob"], languages: ["JavaScript", "Node.js", "React"], category: "Web Development", mentor: "Dr. Smith", completion: 75, startDate: "2025-02-01", endDate: "2025-06-30", submissionDate: null },
-        { id: 2, title: "Sentiment Analysis AI", teamMembers: ["Charlie", "Diana"], languages: ["Python", "TensorFlow"], category: "AI", mentor: "Prof. Jones", completion: 100, startDate: "2025-01-15", endDate: "2025-05-30", submissionDate: "2025-05-25" }, // Submitted early
-        { id: 3, title: "Mobile Fitness Tracker", teamMembers: ["Eve"], languages: ["Kotlin", "SQLite"], category: "Mobile App", mentor: "Dr. Smith", completion: 40, startDate: "2025-03-10", endDate: "2025-08-15", submissionDate: null },
-        { id: 4, title: "Stock Market Predictor", teamMembers: ["Frank", "Grace"], languages: ["Python", "Pandas"], category: "Data Science", mentor: "Prof. Davis", completion: 100, startDate: "2025-02-20", endDate: "2025-07-20", submissionDate: "2025-07-25" } // Submitted late
+    { id: 1, title: "E-Commerce Platform", teamMembers: ["Priya", "Rohan"], languages: ["JavaScript", "Node.js", "React"], category: "Web Development", mentor: "Dr. Sharma", completion: 75, startDate: "2025-02-01", endDate: "2025-06-30", submissionDate: null },
+    { id: 2, title: "Sentiment Analysis AI", teamMembers: ["Arjun", "Anjali"], languages: ["Python", "TensorFlow"], category: "AI", mentor: "Prof. Gupta", completion: 100, startDate: "2025-01-15", endDate: "2025-05-30", submissionDate: "2025-05-25" }, // Submitted early
+    { id: 3, title: "Mobile Fitness Tracker", teamMembers: ["Isha"], languages: ["Kotlin", "SQLite"], category: "Mobile App", mentor: "Dr. Sharma", completion: 40, startDate: "2025-03-10", endDate: "2025-08-15", submissionDate: null },
+    { id: 4, title: "Stock Market Predictor", teamMembers: ["Vikram", "Meera"], languages: ["Python", "Pandas"], category: "Data Science", mentor: "Prof. Singh", completion: 100, startDate: "2025-02-20", endDate: "2025-07-20", submissionDate: "2025-07-25" } // Submitted late
     ];
 
     // --- DOM Elements ---
